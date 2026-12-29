@@ -1,0 +1,7 @@
+models/
+llama.cpp/
+shots/
+__pycache__/
+.venv/
+demo/segments/
+demo/raw.webm
